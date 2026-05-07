@@ -1,0 +1,1 @@
+from views.caissier.encaissements import CaissierEncaissementsView
