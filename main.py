@@ -22,6 +22,7 @@ from views.admin.employes import EmployesView
 from views.admin.livraisons import LivraisonsView
 from views.admin.reservations import ReservationsView
 from views.admin.utilisateurs import UtilisateursView
+from views.admin.ai_assistant import AIAssistantView
 
 # Imports des vues chef
 from views.chef.main import ChefView
@@ -222,6 +223,7 @@ class RestaurantApp(ctk.CTk):
             "livraisons": lambda: LivraisonsView(self.content),
             "reservations": lambda: ReservationsView(self.content),
             "utilisateurs": lambda: UtilisateursView(self.content),
+            "ai_assistant": lambda: AIAssistantView(self.content, user),
             # Chef
             "chef_main": lambda: ChefView(self.content, user),
             

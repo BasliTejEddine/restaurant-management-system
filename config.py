@@ -33,6 +33,7 @@ ROLE_MENUS = {
         ("🚚  Livraisons",   "livraisons"),
         ("📅  Réservations", "reservations"),
         ("🔑  Utilisateurs", "utilisateurs"),
+        ("🤖 Assistant IA", "ai_assistant")
     ],
     "chef": [
         ("👨‍🍳  Cuisine",      "chef_main"),
